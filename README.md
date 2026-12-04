@@ -810,7 +810,7 @@ Prompts the user for confirmation. Exit with status according to whether they an
 
 <h3 id="default">
 
-`default value defaultvalue` [(source)](functions/default.fish)
+`default <value> <defaultvalue>` [(source)](functions/default.fish)
 
 </h3>
 
